@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="vibespring-template" />
+        <module name="vibespring-generator" />
+        <module name="vibespring-ui" />
+        <module name="vibespring-parser" />
+        <module name="vibespring-web" />
+        <module name="vibespring-model" />
+        <module name="vibespring-cli" />
+        <module name="vibespring-core" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="vibespring-cli" options="-parameters" />
+      <module name="vibespring-core" options="-parameters" />
+      <module name="vibespring-generator" options="-parameters" />
+      <module name="vibespring-model" options="-parameters" />
+      <module name="vibespring-parser" options="-parameters" />
+      <module name="vibespring-template" options="-parameters" />
+      <module name="vibespring-ui" options="-parameters" />
+      <module name="vibespring-web" options="-parameters" />
+    </option>
+  </component>
+</project>

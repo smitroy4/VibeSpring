@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-cli/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-cli/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-generator/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-generator/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-model/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-model/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-parser/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-parser/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-template/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-template/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-ui/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-ui/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-web/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/vibespring-web/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

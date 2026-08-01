@@ -1,0 +1,9 @@
+# Project exclude paths
+/vibespring-cli/target/
+/vibespring-core/target/
+/vibespring-generator/target/
+/vibespring-model/target/
+/vibespring-parser/target/
+/vibespring-template/target/
+/vibespring-ui/target/
+/vibespring-web/target/
